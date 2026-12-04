@@ -1,0 +1,7 @@
+issue,affected_column,affected_rows,action_taken,reason
+Whitespace standardization,Object columns,Not quantified,Removed leading and trailing spaces,Ensure consistent text values
+City spelling correction,City,34087,Changed Metropolitian to Metropolitan,Correct inconsistent spelling
+Date conversion,Order_Date,45584,Converted dates to datetime format,Enable date-based analysis
+Time standardization,"Time_Orderd, Time_Order_picked","Order time has 1,731 missing values",Standardized time representations,Prepare for time-based analysis
+Missing values,Multiple columns,"9,184 missing cells",Retained missing values,Avoid unsupported imputation or deletion
+Duplicate check,All columns and ID,0,No duplicate rows or IDs found,No duplicate removal required
