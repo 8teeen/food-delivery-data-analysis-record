@@ -177,6 +177,63 @@ This project provided practical experience in the data analysis process, includi
 
 The analysis helped identify how delivery duration varies across traffic categories, weather conditions, vehicle types, and delivery distances.
 
+# Week 4 – Final Analysis
+
+Summarized key findings.
+
+Compared delivery times across different conditions.
+
+Developed business recommendations.
+
+Documented limitations and future improvements.
+
+Key Findings
+
+Average delivery time: 26.29 minutes.
+
+Median delivery time: 26 minutes.
+
+Deliveries during Jam traffic averaged 31.18 minutes, compared with 21.27 minutes during Low traffic.
+
+Cloudy and Foggy conditions had average delivery times of approximately 28.9 minutes.
+
+Orders with three multiple deliveries averaged 47.82 minutes.
+
+Average calculated delivery distance was 9.74 km.
+
+Distance and delivery time had a positive correlation of 0.322.
+
+Business Recommendations
+
+Improve route planning during heavy traffic.
+
+Review multiple-delivery assignments to reduce delays.
+
+Consider weather conditions when planning deliveries.
+
+Monitor delivery distance and driver performance.
+
+Limitations
+
+The dataset contains missing values.
+
+Correlation does not establish causation.
+
+Haversine distance represents straight-line distance, not actual road distance.
+
+431 records above 50 km were excluded from the distance analysis.
+
+Bicycle deliveries had a very small sample size.
+
+Future Improvements
+
+Build a machine learning model to predict delivery time.
+
+Analyze driver performance.
+
+Explore relationships between multiple delivery factors.
+
+Incorporate actual road distance and external traffic data.
 ## Skills Learned
 
 - Data Cleaning and Preprocessing
